@@ -1,0 +1,257 @@
+/* General styling for the entire website */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Smooth movement when clicking navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation bar */
+header {
+    background-color: #101d35;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.navbar h2 span {
+    color: #00bcd4;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+.navbar ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Home section */
+.hero {
+    background: linear-gradient(135deg, #101d35, #174a75);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #00d4e8;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00bcd4;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #008fa1;
+}
+
+/* About section */
+.about {
+    text-align: center;
+    padding: 70px 15%;
+}
+
+.about h2,
+.team h2,
+.skills h2,
+.contact h2 {
+    font-size: 30px;
+    color: #101d35;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Team members section */
+.team {
+    background-color: #f3f6fa;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual member cards */
+.team-card {
+    background-color: white;
+    width: 240px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+.profile {
+    background-color: #101d35;
+    color: rgb(165, 73, 73);
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.team-card h3 {
+    color: #101d35;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* Social media links */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    color: #00bcd4;
+}
+
+/* Skills section */
+.skills {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #101d35;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+/* Contact section */
+.contact {
+    background-color: #f3f6fa;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px 0;
+    color: #555;
+}
+
+.contact a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: #101d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* Responsive design for mobile phones */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .team-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .team-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
